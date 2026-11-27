@@ -9,6 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# Dados (camadas bronze/prata/ouro) — gerados localmente
+# dados (camadas bronze/prata/ouro) — gerados localmente
 data/
 docs/
