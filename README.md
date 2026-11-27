@@ -1,6 +1,6 @@
 <h1 align="center">Óbito cardiovascular fora do serviço de saúde no Nordeste brasileiro</h1>
 
-<p align="right">Pablo<br>Rodrigo</p>
+<p align="right">Pablo Gomes de Miranda<br>Rodrigo de Queiroz Gonçalves Velez</p>
 
 Classificação de óbitos cardiovasculares do SIM/DataSUS (Nordeste) em ocorridos dentro ou fora do serviço de saúde.
 
@@ -23,12 +23,6 @@ O objetivo do projeto é identificar os fatores individuais e territoriais assoc
 Os dados são públicos e obtidos diretamente das fontes oficiais: declarações de óbito do SIM, habilitações dos estabelecimentos do CNES (ambos pelo FTP do DataSUS) e população e cadastro de municípios do IBGE. A ingestão foi adaptada do projeto [RodrigoVelez/mpti-cd_202601-projeto](https://github.com/RodrigoVelez/mpti-cd_202601-projeto) e organizada em arquitetura medalhão (Bronze, Prata e Ouro).
 
 O dataset final (camada Ouro) tem 782.515 óbitos cardiovasculares de residentes do Nordeste e 24 atributos: características do falecido, grupo da causa, características do município de residência (porte, proporção de idosos, oferta de alta complexidade cardiovascular), campos ligados ao local do óbito e a variável-alvo. A análise completa (sumário, tabela de features, amostra, estatísticas descritivas, visualizações e qualidade dos dados) está em [`notebooks/etapa1.ipynb`](notebooks/etapa1.ipynb).
-
-## Tecnologias
-
-- Python 3.13.13
-- uv 0.11.7
-- pandas 2.3.3, numpy 2.5.5, pyarrow 26.0.1, pyreaddbc 2.0.4, dbfread 2.0.7, scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2
 
 ## Checklist
 
