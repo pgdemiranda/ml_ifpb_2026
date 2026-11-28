@@ -11,4 +11,7 @@ wheels/
 
 # dados (camadas bronze/prata/ouro) — gerados localmente
 data/
-docs/
+
+# arquivos de sistema e temporários do Office
+.DS_Store
+~$*
