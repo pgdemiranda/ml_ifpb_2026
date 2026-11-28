@@ -14,9 +14,6 @@ O objetivo do projeto é identificar os fatores individuais e territoriais assoc
 
 1. ABREU, Sterffeson L. L. de; ABREU, Joana D’Arc M. F. de; BRANCO, Maria dos Remédios F. C.; SANTOS, Alcione M. dos. Óbitos Intra e Extra-Hospitalares por Infarto Agudo do Miocárdio nas Capitais Brasileiras. Arquivos Brasileiros de Cardiologia, v. 117, n. 2, p. 319-326, 2021.
 2. MOREIRA, Humberto G.; BARRETO, Thiago C. Out-of-Hospital Excess Mortality From Cardiovascular Diseases During the COVID-19 Pandemic in Brazil. Cureus, v. 18, n. 5, 2026.
-3. SILVA, Geovanna A.; SANTOS, Carlos H.; LEÃO-CORDEIRO, Jacqueline A. B.; SILVA, Antonio M. T. C. Temporal trends and regional disparities in mortality from acute myocardial infarction in Brazil: a time series study, 2015-2024. Epidemiologia e Serviços de Saúde, v. 35, 2026.
-4. BARRIO, João V.; CABRAL, Rafael S. B.; SILVA, Sonia R. M. R.; VICTOR, Audêncio; AJALLA, Maria E. A.; SANTOS-PINTO, Cláudia D. B. et al. Cardiovascular disease mortality in a Central-West Brazilian capital: a spatial, temporal, and ecological analysis. PLoS One, v. 21, n. 9, 2026.
-5. DUTRA, Amanda C.; SILVA, Lincoln L.; BORBA, Isadora M.; SANTOS, Amanda G. A.; MARQUEZONI, Diogo P.; BELTRAME, Matheus H. A. et al. Analysis of the Predictors of Mortality from Ischemic Heart Diseases in the Southern Region of Brazil: A Geographic Machine-Learning-Based Study. Global Heart, v. 19, n. 1, 2024.
 
 ## Entendimento dos Dados
 
