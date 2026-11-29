@@ -15,3 +15,6 @@ data/
 # arquivos de sistema e temporários do Office
 .DS_Store
 ~$*
+
+# LaTeX
+docs/relatorio_etapa1/
