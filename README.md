@@ -28,7 +28,7 @@ O objetivo do projeto é identificar os fatores individuais e territoriais assoc
 
 Os dados são públicos e obtidos diretamente das fontes oficiais: declarações de óbito do SIM, habilitações dos estabelecimentos do CNES (ambos pelo FTP do DataSUS) e população e cadastro de municípios do IBGE. A ingestão foi adaptada do projeto [RodrigoVelez/mpti-cd_202601-projeto](https://github.com/RodrigoVelez/mpti-cd_202601-projeto) e organizada em arquitetura medalhão (Bronze, Prata e Ouro).
 
-O dataset final (camada Ouro) tem 782.515 óbitos cardiovasculares de residentes do Nordeste e 24 atributos: características do falecido, grupo da causa, características do município de residência (porte, proporção de idosos, oferta de alta complexidade cardiovascular), campos ligados ao local do óbito e a variável-alvo. A análise completa (sumário, tabela de features, amostra, estatísticas descritivas, visualizações e qualidade dos dados) está em [`notebooks/etapa1.ipynb`](notebooks/etapa1.ipynb).
+O dataset final (camada Ouro) tem 782.515 óbitos cardiovasculares de residentes do Nordeste e 24 atributos: características do falecido, grupo da causa, características do município de residência (porte, proporção de idosos, oferta de alta complexidade cardiovascular), campos ligados ao local do óbito e a variável-alvo. A análise completa (sumário, tabela de features, amostra, estatísticas descritivas, visualizações, proporção de óbitos fora do serviço por categoria, qualidade dos dados, balanceamento de classes e evolução no tempo) está em [`notebooks/etapa1.ipynb`](notebooks/etapa1.ipynb).
 
 ## Checklist
 
